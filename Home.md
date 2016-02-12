@@ -8,7 +8,7 @@ repositories {
     }
 dependencies {
     ...
-    compile 'com.marshalchen.ultimaterecyclerview:library:0.3.3'
+    compile 'com.marshalchen.ultimaterecyclerview:library:0.4.0'
 }
 ```
 
