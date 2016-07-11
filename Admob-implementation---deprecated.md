@@ -1,6 +1,6 @@
 
 ####Admob implementation
-![ultimate_recyclerview](https://raw.githubusercontent.com/HKMOpen/UltimateRecyclerView/master/demo/adbanner.gif)
+
 ```java
 
  private AdView createadmob() {
