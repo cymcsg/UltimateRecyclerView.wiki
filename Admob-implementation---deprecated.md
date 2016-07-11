@@ -74,7 +74,7 @@ There is a new way to implement the AdView into the recyclerView
         adSize = AdSize.MEDIUM_RECTANGLE;
         final AdView mAdView = new AdView(this);
         mAdView.setAdSize(adSize);
-        mAdView.setAdUnitId("/1015938/Hypebeast_App_320x50");
+        mAdView.setAdUnitId("___google__ad_id__");
 
 
         // Create an ad request.
