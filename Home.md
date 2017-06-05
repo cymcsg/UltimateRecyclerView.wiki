@@ -1,7 +1,7 @@
 Welcome to the UltimateRecyclerView wiki!
 
-##Setup
-######1.Integration
+## Setup
+###### 1.Integration
 ```groovy
 repositories {
         jcenter()
@@ -12,7 +12,7 @@ dependencies {
 }
 ```
 
-###Features:
+### Features:
 * Swipe to refresh(using android.support.v4.widget.SwipeRefreshLayout)
 * Many kinds of animations
 * Swipe to dismiss
@@ -26,7 +26,7 @@ dependencies {
 
 
 
-###Changes in 0.3.2:
+### Changes in 0.3.2:
 - [x] add a empty view when the adapter do not have data
 - [x] add some colorful styles of  `swipe to refresh`
 - [x] add swapAdapter() ,getAdapter() etc.
@@ -36,7 +36,7 @@ dependencies {
 - [x] add method to set default swipe to dismiss color
 
 
-###Upcoming features:
+### Upcoming features:
 * More animations
 * Add sticky header like instagram
 * ...
