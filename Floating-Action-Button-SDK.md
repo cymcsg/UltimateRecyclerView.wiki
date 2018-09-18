@@ -67,7 +67,8 @@ To create my own FloatingActionsMenu, but there's no way to set it to recycler v
 The detail in the xml:
 ```xml
 
-<com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu xmlns:android="http://schemas.android.com/apk/res/android"
+<com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:fab="http://schemas.android.com/apk/res-auto"
     android:id="@+id/customfloatingActionMenu"
     android:layout_width="wrap_content"
